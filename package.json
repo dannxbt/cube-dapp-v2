@@ -38,7 +38,7 @@
     "lucide-react": "^0.479.0",
     "mini-svg-data-uri": "^1.4.4",
     "motion": "^12.4.10",
-    "next": "15.3.0",
+    "next": "15.5.29",
     "next-nprogress-bar": "^2.4.7",
     "postgres": "^3.4.5",
     "react": "^18",
